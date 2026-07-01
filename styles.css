@@ -245,6 +245,7 @@ p {
 .photo {
   aspect-ratio: 1 / 1;
   width: 100%;
+  height: auto; /* let aspect-ratio set height, not the img's height attribute */
   max-width: 280px;
   border-radius: 50%;
   background: var(--accent-soft);
@@ -639,12 +640,20 @@ p {
     position: static;
     flex-direction: row;
     align-items: center;
+    gap: 16px;
   }
 
   .photo-placeholder,
   .photo {
-    width: 120px;
+    width: 96px;
+    height: 96px; /* explicit square so it stays a circle in the flex row */
     flex-shrink: 0;
+  }
+
+  .contact-card {
+    max-width: none;
+    flex: 1 1 auto;
+    min-width: 0; /* allow the card to shrink instead of overflowing the row */
   }
 
   .news-list li,
