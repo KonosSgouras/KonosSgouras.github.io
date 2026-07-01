@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Konstantinos Sgouras - MSc Student &amp; Research Assistant</title>
+  <meta name="description" content="Personal website of Konstantinos Sgouras, MSc student and research assistant in the SAFARI Research Group at ETH Zurich." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#top" class="brand">Konstantinos Sgouras</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container" id="about">
+      <div class="hero-text">
+        <p class="eyebrow">MSc Student &amp; Research Assistant · D-ITET</p>
+        <h1>Konstantinos Sgouras</h1>
+        <p class="lead">
+          I'm a master's student and research assistant at <strong>ETH Zurich</strong>,
+          advised by <strong>Prof. Onur Mutlu</strong> in the
+          <strong>SAFARI Research Group</strong>. My research spans computer
+          architecture and memory systems, at the intersection of hardware and
+          software, with a focus on high performance and energy efficiency.
+        </p>
+        <p>
+          I currently work on
+          <strong>Processing-in-Memory (PIM)</strong> and, in particular,
+          <strong>Processing-using-Memory (PuM)</strong> architectures, and
+          during my master's I have also worked on virtual memory and
+          microarchitecture.
+        </p>
+        <p>
+          Before ETH, I completed my BSc at the National and Kapodistrian
+          University of Athens (NKUA, 2020-2024), where I did my thesis on CPU
+          reliability with <strong>Prof. Dimitris Gizopoulos</strong>.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#publications">See publications</a>
+          <a class="btn" href="assets/cv.pdf" download="Konstantinos_Sgouras_CV.pdf">Download CV (PDF)</a>
+        </div>
+        <ul class="socials">
+          <li><a href="mailto:ksgoura@ethz.ch">Email</a></li>
+          <li><a href="https://scholar.google.com/citations?user=R0nTyAcAAAAJ&hl=en">Google Scholar</a></li>
+          <li><a href="https://github.com/KonosSgouras">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/konstantinos-sgouras-2b9286245/">LinkedIn</a></li>
+          <li><a href="https://orcid.org/0009-0000-1953-0675">ORCID</a></li>
+        </ul>
+      </div>
+      <div class="hero-photo">
+        <img class="photo" src="assets/profile.png" alt="Konstantinos Sgouras" width="280" height="280" />
+        <address class="contact-card">
+          <strong>Konstantinos Sgouras</strong><br />
+          SAFARI Research Group, D-ITET<br />
+          ETZ F78<br />
+          ETH Zurich<br />
+          Zurich, Switzerland
+        </address>
+      </div>
+    </section>
+
+    <section class="section container" id="news">
+      <h2>News</h2>
+      <ul class="news-list">
+        <li>
+          <time datetime="2026-06">Jun 2026</time>
+          <span><em>Revelator</em> accepted at <strong>ISCA 2026</strong>. 🎉</span>
+        </li>
+        <li>
+          <time datetime="2026-06">Jun 2026</time>
+          <span><em>ColumnKeeper</em> accepted at <strong>ISCA 2026</strong>. 🎉</span>
+        </li>
+        <li>
+          <time datetime="2026-03">2026</time>
+          <span>Co-organized the <em>Virtuoso</em> workshop at <strong>ASPLOS 2026</strong>.</span>
+        </li>
+        <li>
+          <time datetime="2025-10">Oct 2025</time>
+          <span>Co-organized the <em>Virtuoso</em> workshop at <strong>MICRO 2025</strong>.</span>
+        </li>
+        <li>
+          <time datetime="2025-03">2025</time>
+          <span><em>Virtuoso</em> paper accepted at <strong>ASPLOS 2025</strong>.</span>
+        </li>
+        <li>
+          <time datetime="2023-10">Oct 2023</time>
+          <span><em>Virtuoso</em> poster accepted at the <strong>MICRO 2023 SRC</strong>.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section container" id="publications">
+      <h2>Publications</h2>
+      <p class="section-lead">
+        See my
+        <a href="https://scholar.google.com/citations?user=R0nTyAcAAAAJ&hl=en">Google Scholar</a>
+        for the most up-to-date list.
+      </p>
+
+      <div class="pub-filter" role="tablist" aria-label="Filter publications">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="conference">Conference</button>
+        <button class="chip" data-filter="preprint">Preprints</button>
+        <button class="chip" data-filter="thesis">Thesis</button>
+      </div>
+
+      <h3 class="pub-year">2026</h3>
+      <ol class="pubs">
+        <li class="pub" data-type="conference">
+          <div class="pub-thumb" aria-hidden="true">📄</div>
+          <div class="pub-body">
+            <p class="pub-title">Revelator: Rapid Data Fetching via OS-Driven Hash-based Speculative Address Translation</p>
+            <p class="pub-authors">
+              K. Kanellopoulos, <strong>K. Sgouras</strong>, A. K. Kakolyris,
+              V.-P. Nitu, B. K. Konar, R. Bera, O. Mutlu.
+            </p>
+            <p class="pub-venue">
+              <em>ISCA</em>, 2026.
+            </p>
+          </div>
+        </li>
+        <li class="pub" data-type="conference">
+          <div class="pub-thumb" aria-hidden="true">📄</div>
+          <div class="pub-body">
+            <p class="pub-title">ColumnKeeper: Efficient Solutions for Mitigating ColumnDisturb in DRAM-based Systems</p>
+            <p class="pub-authors">
+              A. K. Kakolyris, F. N. Bostanci, A. Olgun, I. E. Yuksel,
+              H. Songara, <strong>K. M. Sgouras</strong>, U. Baser,
+              K. Kanellopoulos, A. G. Yaglikci, O. Mutlu.
+            </p>
+            <p class="pub-venue">
+              <em>ISCA</em>, 2026.
+            </p>
+          </div>
+        </li>
+        <li class="pub" data-type="preprint">
+          <div class="pub-thumb" aria-hidden="true">📄</div>
+          <div class="pub-body">
+            <p class="pub-title">In-DRAM Signature Generation Using Simultaneous Multiple-Row Activation: An Experimental Study of Off-The-Shelf DRAM Chips</p>
+            <p class="pub-authors">
+              U. Baser, I. E. Yuksel, F. N. Bostanci, <strong>K. Sgouras</strong>,
+              A. Olgun, E. H. Demirli, Z. Yue, H. Songara, O. Ergin, O. Mutlu.
+            </p>
+            <p class="pub-venue">
+              <em>arXiv preprint</em>, 2026.
+            </p>
+          </div>
+        </li>
+      </ol>
+
+      <h3 class="pub-year">2025</h3>
+      <ol class="pubs">
+        <li class="pub" data-type="conference">
+          <div class="pub-thumb" aria-hidden="true">📄</div>
+          <div class="pub-body">
+            <p class="pub-title">Virtuoso: Enabling Fast and Accurate Virtual Memory Research via an Imitation-based Operating System Simulation Methodology</p>
+            <p class="pub-authors">
+              K. Kanellopoulos, <strong>K. Sgouras</strong>, F. N. Bostanci,
+              A. K. Kakolyris, B. K. Konar, R. Bera, M. Sadrosadati, R. Kumar,
+              N. Vijaykumar, O. Mutlu.
+            </p>
+            <p class="pub-venue">
+              <em>ASPLOS</em>, 2025.
+            </p>
+          </div>
+        </li>
+      </ol>
+
+      <h3 class="pub-year">2024</h3>
+      <ol class="pubs">
+        <li class="pub" data-type="preprint">
+          <div class="pub-thumb" aria-hidden="true">📄</div>
+          <div class="pub-body">
+            <p class="pub-title">Virtuoso: An Open-source, Comprehensive and Modular Simulation Framework for Virtual Memory Research</p>
+            <p class="pub-authors">
+              K. Kanellopoulos, <strong>K. Sgouras</strong>, O. Mutlu.
+            </p>
+            <p class="pub-venue">
+              <em>arXiv preprint</em>, 2024.
+            </p>
+          </div>
+        </li>
+        <li class="pub" data-type="thesis">
+          <div class="pub-thumb" aria-hidden="true">🎓</div>
+          <div class="pub-body">
+            <p class="pub-title">Soft Error Rate Measurements through ACE Analysis in TLB Structures of CPUs</p>
+            <p class="pub-authors">
+              <strong>K. M. I. Sgouras</strong>.
+            </p>
+            <p class="pub-venue">
+              <em>BSc Thesis, National and Kapodistrian University of Athens (NKUA)</em>, 2024.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section container" id="teaching">
+      <h2>Teaching</h2>
+      <p class="section-lead">Teaching Assistant at ETH Zurich.</p>
+      <ul class="teaching-list">
+        <li>
+          <strong>Digital Design and Computer Architecture (DDCA)</strong>,
+          Teaching Assistant. Spring 2026. ETH Zurich.
+        </li>
+        <li>
+          <strong>Seminar in Computer Architecture</strong>, Teaching Assistant.
+          Spring 2026. ETH Zurich.
+        </li>
+        <li>
+          <strong>Computer Architecture</strong>, Teaching Assistant.
+          Fall 2025. ETH Zurich.
+        </li>
+        <li>
+          <strong>Seminar in Computer Architecture</strong>, Teaching Assistant.
+          Fall 2025. ETH Zurich.
+        </li>
+        <li>
+          <strong>Digital Design and Computer Architecture (DDCA)</strong>,
+          Teaching Assistant. Spring 2025. ETH Zurich.
+        </li>
+        <li>
+          <strong>Fundamentals of Computer Architecture (FoCA)</strong>,
+          Teaching Assistant. Spring 2025. ETH Zurich.
+        </li>
+        <li>
+          <strong>Seminar in Computer Architecture</strong>, Teaching Assistant.
+          Spring 2025. ETH Zurich.
+        </li>
+      </ul>
+    </section>
+
+    <section class="section container" id="cv">
+      <h2>CV</h2>
+      <p class="section-lead">
+        A full CV is available as a <a href="assets/cv.pdf" download="Konstantinos_Sgouras_CV.pdf">PDF</a>. Short version below.
+      </p>
+
+      <div class="cv-grid">
+        <div class="cv-col">
+          <h3>Education</h3>
+          <ul class="timeline">
+            <li>
+              <span class="when">2024-2026</span>
+              <span class="what">
+                <strong>MSc in Electrical Engineering and Information Technology</strong><br />
+                ETH Zurich<br />
+                SAFARI Research Group<br />
+                Advisor: Prof. Onur Mutlu
+              </span>
+            </li>
+            <li>
+              <span class="when">2020-2024</span>
+              <span class="what">
+                <strong>BSc in Informatics and Telecommunications</strong><br />
+                National and Kapodistrian University of Athens (NKUA)
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="cv-col">
+          <h3>Experience</h3>
+          <ul class="timeline">
+            <li>
+              <span class="when">2024-present</span>
+              <span class="what">
+                <strong>Research Assistant</strong><br />
+                SAFARI Research Group, ETH Zurich
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="cv-col">
+          <h3>Awards</h3>
+          <ul class="timeline">
+            <li>
+              <span class="when">2023</span>
+              <span class="what">
+                3rd Place, ACM Student Research Competition (SRC),
+                MICRO 2023 - for <em>Virtuoso</em>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <h2>Contact</h2>
+      <p class="section-lead">
+        The best way to reach me is by email.
+      </p>
+      <p class="contact-email">
+        <a href="mailto:ksgoura@ethz.ch">ksgoura@ethz.ch</a><br />
+        <a href="mailto:sgouraskon@gmail.com">sgouraskon@gmail.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-socials">
+        <li>
+          <a href="mailto:ksgoura@ethz.ch" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://scholar.google.com/citations?user=R0nTyAcAAAAJ&hl=en" aria-label="Google Scholar">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v3.5L12 20l7-3.32v-3.5L12 17l-7-3.82z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/KonosSgouras" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.72-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.79.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/konstantinos-sgouras-2b9286245/" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.55V9h3.57v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.2.8 24 1.77 24h20.45c.98 0 1.78-.8 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://orcid.org/0009-0000-1953-0675" aria-label="ORCID">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 17.5H4.9V8.9h1.6v8.6zM5.7 7.6a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/><path d="M9.3 8.9h3.6c3.4 0 4.9 2.4 4.9 4.3 0 2.1-1.6 4.3-4.9 4.3H9.3V8.9zm1.6 7.2h1.8c2.6 0 3.2-1.9 3.2-2.9 0-1.6-1-2.9-3.2-2.9h-1.8v5.8z"/></svg>
+          </a>
+        </li>
+      </ul>
+      <p class="footer-top"><a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
